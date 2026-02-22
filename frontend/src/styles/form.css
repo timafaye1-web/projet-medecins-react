@@ -1,0 +1,37 @@
+.dossier-form {
+  background: #e6e6e6;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+  display: grid;
+  gap: 10px;
+}
+
+.dossier-form input,
+.dossier-form select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.btn-primary {
+  background: #1e73be;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: #1e73be;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.full-width {
+  width: 100%;
+}
